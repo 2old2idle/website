@@ -5,6 +5,18 @@
 [build.environment]
   SECRETS_SCAN_OMIT_PATHS = "_content/site.json"
 
+# ── MAINTENANCE MODE ─────────────────────────────────────────────
+# While this block is present, EVERY URL on the site shows
+# maintenance.html and nothing else is reachable.
+# To bring the site back: delete this block (down to the END line),
+# commit, and push. Nothing else needs to change.
+[[redirects]]
+  from = "/*"
+  to = "/maintenance.html"
+  status = 200
+  force = true
+# ── END MAINTENANCE MODE ─────────────────────────────────────────
+
 [[redirects]]
   from = "/*"
   to = "/404.html"

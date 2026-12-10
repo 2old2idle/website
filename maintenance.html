@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="The CBS RFC website is temporarily offline."/>
+  <title>Temporarily Offline | CBS RFC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500&display=swap" rel="stylesheet"/>
+  <!-- Self-contained on purpose: while maintenance mode is on, every URL
+       (including /assets/*) is rewritten to this page, so no local CSS,
+       JS, or images can be loaded from here. -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: #002241;
+      color: #fff;
+      font-family: 'Manrope', system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+      text-align: center;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 40rem; }
+    .club {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #C9A84C;
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-family: 'Bebas Neue', Impact, sans-serif;
+      font-weight: 400;
+      font-size: clamp(3.5rem, 12vw, 6.5rem);
+      line-height: 0.95;
+      margin-bottom: 1.75rem;
+    }
+    p { color: rgba(255,255,255,0.7); font-size: 1.125rem; line-height: 1.7; }
+    p + p { margin-top: 1rem; }
+    .rule { width: 4rem; height: 3px; background: #C9A84C; margin: 2.5rem auto; }
+    .links { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+    .links a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      font-size: 1.05rem;
+      text-decoration: none;
+      padding: 0.9rem 2rem;
+      transition: background 0.15s, color 0.15s;
+    }
+    .links a.primary { background: #C9A84C; color: #002241; }
+    .links a.primary:hover { background: #fff; }
+    .links a.secondary { border: 2px solid #fff; color: #fff; }
+    .links a.secondary:hover { background: #fff; color: #002241; }
+    .links a:focus-visible { outline: 3px solid #7BA2D5; outline-offset: 3px; }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="club">CBS Rugby Football Club</div>
+    <h1>Temporarily Offline</h1>
+    <p>Our website is taking a halftime break.</p>
+    <div class="rule" role="presentation"></div>
+    <div class="links">
+      <a class="primary" href="mailto:cbs.rugby.fc@gmail.com">Email the Club</a>
+      <a class="secondary" href="https://www.instagram.com/cbs_rugby/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <footer>Est. 1968</footer>
+  </main>
+</body>
+</html>
